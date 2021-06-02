@@ -23,7 +23,7 @@
 | /clusters/clusterName/schemas/schemaName/edit   | Schema edit page           |
 | ... | ...|
 
-**Dashboard tab**
+1. **Dashboard tab**
 
 1. Page enlists overall statistic on amount of online/offline clusters. On start from compose resolves to 2 online clusters
 2. Tile-like statistic on each cluster contains Name of the Cluster, amount of Brokers,Partitions, Topics,Production,Consumption
@@ -32,7 +32,7 @@
 5. Checkbox [HIDE ONLINE CLUSTERS] hides online cluster tiles
 6. Page updates its information: never?
 
-**Left Panel**
+2. **Left Panel**
 1. Panel contains each cluster with name and green / red  online-status dot in title
 2. Each cluster contains links to Brokers, Topics, Consumers.
 3. Cluster contains links to Schema Registry, Kafka Connect, when there's a connection to  (Schema Registry, Kafka Connect)
@@ -42,13 +42,13 @@
 7. Click to the Schema Registry routes to **Schema overview** of that cluster  (/clusters/clusterName/schemas)
 8. Click to the Kafka Connect routes to **Kafka Connect overview** of that cluster  (/clusters/clusterName/connectors)
 
-**Brokers overview**
+3. **Brokers overview page**
 
 1. Page show 3 tiles: Uptime, Partitions, Disk Usage
 2. Uptime shows TOTAL BROKERS, ACTIVE CONTROLLERS, ZOOKEEPER STATUS:(online)
 3. Page updates information every 5 seconds (via `api/clusters/clusterName/stats` request)
 
-**Topics overview**
+4. **Topics overview**
 
 1. Page contains action panel with: checkbox('show internal topics'), search input.
 2. Action panel  contains 'create new topic' button in `default` mode
@@ -64,52 +64,52 @@
 12. Page doesn't update its content automatically
 
 
-**Consumer-groups overview**
+5. **Consumer-groups overview page**
 
 1. Page contains list of consumer groups: `Consumer group ID`	`Num of consumers`	`Num of topics`
 2. Page contains search by `Consumer group ID`
 3. Link on row with consumer-group routes to **Consumer-group settings page** (`/clusters/clusterName/consumer-groups/groupId`)
 3. Page doesn't update itself automatically
 
-**Consumer-group settings page**
+6. **Consumer-group settings page**
 1. Page contains grid of `Consumer ID`	`Host`	`Topic`	`Partition` `Messages behind`	`Current offset`	`End offset`
 2. Page doesn't update itself automatically
 
-**Schemas overview page**
+7. **Schemas overview page**
 1. Page contains select for changing **Global Compatibility Level**(`BACKWARD`,`BACKWARD_TRANSITIVE`, `FORWARD`, `FORWARD_TRANSITIVE`, `FULL`, `FULL_TRANSITIVE`,`NONE`).
 2. Changing **Global Compatibility Level** shows confirmation modal
 3. Page contains button `Create new Schema` that routes to **new Schema page** (`clusters/clusterName/schemas/create_new`)
 4. Page contains list of schemas with  columns (`Schema Name`	`Version`	`Compatibility`)
 5. Clicking on schema row routes to the **schema overview page** (`/clusters/clusterName/schemas/schemaName/latest`)
 
-**Schema overview page** 
+8. **Schema overview page** 
 1. Page contains Latest version of the schema
 2. Page contains buttons to `Update Schema` `Remove` 
 3. Clicking `Update Schema` button routes to *Schema edit page*(`/clusters/clusterName/schemas/schemaName/edit`)
 
-***Schema edit page** 
+9. **Schema edit page** 
 1. Page contains `SCHEMA Type` `Compatibility Level` selects
 2. Page contains vertically splitted up views of `Latest Schema` `New Schema` inputs
 3. Page contains button `Submit`
 4. `Submit` button is disabled when no changes were applied to `New Schema` input
 
 
-**new Schema page**
+10. **New Schema page**
 1. Page contains form  with `Subject`, `Schema`, `Schema Type` (`AVRO`, `JSON`, `PROTOBUF`)
 2. On clicking `submit` button, when fields are filled new schema is created
 
-**Kafka Connect overview page**
+11. **Kafka Connect overview page**
 1. Page contains number of connectors 
 2. Page contains button  Create connector
 
 
-**New Topic creation page**
+12. **New Topic creation page**
 
 1. Page contains topic information: `PARTITIONS` `REPLICATION FACTOR` `URP` `IN SYNC REPLICAS` `TYPE` `SEGMENT SIZE` `SEGMENT COUNT`
 2. Page contains list of partitions, containing: `Partition ID`	`Broker leader`	`Min offset`	`Max offset`
 3. Page doesn't update itself automatically
 
-**Topic overview page**
+13. **Topic overview page**
 
 1. Page contains tabs: `Overview` `Messages` `Consumers` `Settings`
 2. `Messages`  contains search for messages via Partitions, Seek Type(`Offset`, `Timestamp`), Search, Submit
