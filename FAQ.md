@@ -6,3 +6,19 @@ Add these env. properties:
       SPRING_SECURITY_USER_NAME: admin
       SPRING_SECURITY_USER_PASSWORD: pass
 ```
+
+### Role based access control (authorization)
+
+[#753](https://github.com/provectus/kafka-ui/issues/753) (WIP)
+
+### OAuth 2
+
+See [this](https://github.com/provectus/kafka-ui/blob/master/documentation/guides/SSO.md) guide.
+
+### LDAP
+
+See [this](https://github.com/provectus/kafka-ui/blob/master/documentation/compose/auth-ldap.yaml#L29) example.
+
+### SAML
+
+Planned, see [#478](https://github.com/provectus/kafka-ui/issues/478)
