@@ -5,3 +5,7 @@ If you are running against confluent cloud and you have specified correctly the 
 https://docs.confluent.io/platform/current/connect/license.html
 
 Good resource for what properties are needed here: https://gist.github.com/rmoff/49526672990f1b4f7935b62609f6f567
+
+# Cluster authorization failed
+
+Check [required permissions](https://github.com/provectus/kafka-ui/wiki/FAQ#required-aclmsk-permissions).
