@@ -22,3 +22,17 @@ See [this](https://github.com/provectus/kafka-ui/blob/master/documentation/compo
 ### SAML
 
 Planned, see [#478](https://github.com/provectus/kafka-ui/issues/478)
+
+### Required ACL/MSK permissions
+
+ACL:
+todo
+
+MSK:
+```
+      "kafka-cluster:Connect",
+      "kafka-cluster:Describe*",
+      "kafka-cluster:CreateTopic",
+      "kafka-cluster:AlterGroup",
+      "kafka-cluster:ReadData"
+```
