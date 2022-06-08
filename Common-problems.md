@@ -9,3 +9,7 @@ Good resource for what properties are needed here: https://gist.github.com/rmoff
 # Cluster authorization failed
 
 Check [required permissions](https://github.com/provectus/kafka-ui/wiki/FAQ#required-aclmsk-permissions).
+
+# Confluent cloud errors
+
+Set this property to `true`: `KAFKA_CLUSTERS_<id>_DISABLELOGDIRSCOLLECTION`
