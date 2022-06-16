@@ -13,3 +13,7 @@ Check [required permissions](https://github.com/provectus/kafka-ui/wiki/FAQ#requ
 # Confluent cloud errors
 
 Set this property to `true`: `KAFKA_CLUSTERS_<id>_DISABLELOGDIRSCOLLECTION`
+
+# AWS MSK w/ IAM: Access denied
+https://github.com/provectus/kafka-ui/discussions/1104#discussioncomment-1656843
+https://github.com/provectus/kafka-ui/discussions/1104#discussioncomment-2963449
