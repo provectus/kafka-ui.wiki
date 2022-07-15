@@ -19,6 +19,10 @@ See [this](https://github.com/provectus/kafka-ui/blob/master/documentation/guide
 
 See [this](https://github.com/provectus/kafka-ui/blob/master/documentation/compose/auth-ldap.yaml#L29) example.
 
+### Active Directory (LDAP) 
+
+See [this](https://github.com/provectus/kafka-ui/blob/master/documentation/compose/auth-ldap.yaml#L29) example.
+
 ### SAML
 
 Planned, see [#478](https://github.com/provectus/kafka-ui/issues/478)
