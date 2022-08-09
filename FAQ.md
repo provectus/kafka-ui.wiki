@@ -13,7 +13,7 @@ Add these env. properties:
 
 ### OAuth 2
 
-See [this](https://github.com/provectus/kafka-ui/blob/master/documentation/guides/SSO.md) guide.
+See [this](https://github.com/provectus/kafka-ui/wiki/Set-up-OAuth2---SSO) guide.
 
 ### LDAP
 
