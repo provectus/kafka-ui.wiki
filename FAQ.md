@@ -61,3 +61,7 @@ def name = value.name
 def age = value.age
 name == "iliax" && age == 30
 ```
+
+### Can I use the app as API?
+
+Yes, you can. Swagger declaration is located [here](https://github.com/provectus/kafka-ui/blob/master/kafka-ui-contract/src/main/resources/swagger/kafka-ui-api.yaml).
