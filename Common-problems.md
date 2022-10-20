@@ -17,6 +17,7 @@ Set this property to `true`: `KAFKA_CLUSTERS_<id>_DISABLELOGDIRSCOLLECTION`
 # AWS MSK w/ IAM: Access denied
 https://github.com/provectus/kafka-ui/discussions/1104#discussioncomment-1656843
 https://github.com/provectus/kafka-ui/discussions/1104#discussioncomment-2963449
+https://github.com/provectus/kafka-ui/issues/2184#issuecomment-1198506124
 
 # DataBufferLimitException: Exceeded limit on max bytes to buffer
 
