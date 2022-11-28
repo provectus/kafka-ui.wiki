@@ -44,8 +44,6 @@
         - CREATE
         - EDIT
         - DELETE
-        - ANALYSIS_VIEW
-        - ANALYSIS_RUN
         - MESSAGES_READ
         - MESSAGES_PRODUCE
         - MESSAGES_DELETE
