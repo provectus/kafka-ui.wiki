@@ -4,7 +4,7 @@ In this article we'll guide how to setup Kafka-UI with role-based access control
 ## Authentication methods
 First of all, you'd need to setup authentication method(s).
 Refer to [this](https://github.com/provectus/kafka-ui/wiki/OAuth-Configuration) article for OAuth2 setup.
-LDAP: TBD
+<br/>LDAP: TBD
 
 ## Config placement
 First of all you have to decide if either:
@@ -57,9 +57,9 @@ In this example we define a role `memelords` which will contain all the users wi
 ```
 ### Providers
 A list of supported providers and corresponding subject fetch mechanism:
-- oauth_google: user, domain
-- oauth_github: user, organization
-- oauth_cognito: user, group
+- oauth_google: `user`, `domain`
+- oauth_github: `user`, `organization`
+- oauth_cognito: `user`, `group`
 - ldap: (unsupported yet, will do in 0.6 release)
 - ldap_ad: (unsupported yet, will do in 0.6 release)
 
@@ -71,7 +71,7 @@ They consist of:
 1. Resource
 Can be one of: `CLUSTERCONFIG`, `TOPIC`, `CONSUMER`, `SCHEMA`, `CONNECT`, `KSQL`.
 2. Resource value
-Either a fixed string or a regular expression identifying resource. Value is not applicable for clusterconfig and ksql resources. Please do not fill it.
+Either a fixed string or a regular expression identifying resource. Value is not applicable for `clusterconfig` and `ksql` resources. Please do not fill it.
 3. Actions
 It's a list of actions (the possible values depend on the resource, see the lists below) which will be applied to the certain permission.
 Also note, there's a special action for any of the resources called "all", it will virtually grant all the actions within the corresponding resource. 
@@ -85,12 +85,12 @@ An example for enabling viewing and creating topics which name start with "derp"
 
 #### Actions
 A list of all the actions for the corresponding resources (please note neither resource or action names are case-sensitive):
-- clusterconfig: view, edit
-- topic: view, create, edit, delete, messages_read, messages_produce, messages_delete
-- consumer: view, delete, reset_offsets
-- schema: view, create, delete, edit, modify_global_compatibility
-- connect: view, edit, create
-- ksql: execute
+- `clusterconfig`: `view`, `edit`
+- `topic`: `view`, `create`, `edit`, `delete`, `messages_read`, `messages_produce`, `messages_delete`
+- `consumer`: `view`, `delete`, `reset_offsets`
+- `schema`: `view`, `create`, `delete`, `edit`, `modify_global_compatibility`
+- `connect`: `view`, `edit`, `create`
+- `ksql`: `execute`
 
 # Example file
 #### A complete file example:
@@ -141,7 +141,7 @@ rbac:
         - resource: topic
           value: "ololo.*"
           actions: # can be a multiline list
-            - VIEW
+            - VIEW # can be upper or lower case
             - CREATE
             - EDIT
             - DELETE
@@ -175,7 +175,7 @@ rbac:
 ```
 rbac:
   roles:
-    - name: "TEST"
+    - name: "readonly"
       clusters:
         # FILL THIS
       subjects:
@@ -192,11 +192,11 @@ rbac:
 
         - resource: consumer
           value: ".*"
-          actions: [ VIEW ]
+          actions: [ view ]
 
         - resource: schema
           value: ".*"
-          actions: [ VIEW ]
+          actions: [ view ]
 
         - resource: connect
           value: ".*"
@@ -207,7 +207,7 @@ rbac:
 ```
 rbac:
   roles:
-    - name: "TEST"
+    - name: "admins"
       clusters:
         # FILL THIS
       subjects:
