@@ -52,11 +52,11 @@ In this example we define a role `memelords` which will contain all the users wi
 ```
 ### Providers
 A list of supported providers and corresponding subject fetch mechanism:
-oauth_google: user, domain
-oauth_github: user, organization
-oauth_cognito: user, group
-ldap: (unsupported yet, will do in 0.6 release)
-ldap_ad: (unsupported yet, will do in 0.6 release)
+- oauth_google: user, domain
+- oauth_github: user, organization
+- oauth_cognito: user, group
+- ldap: (unsupported yet, will do in 0.6 release)
+- ldap_ad: (unsupported yet, will do in 0.6 release)
 
 Find the more detailed examples in a full example file lower.
 
@@ -80,15 +80,15 @@ An example for enabling viewing and creating topics which name start with "derp"
 
 #### Actions
 A list of all the actions for the corresponding resources (please note neither resource or action names are case-sensitive):
-clusterconfig: view, edit
-topic: view, create, edit, delete, messages_read, messages_produce, messages_delete
-consumer: view, delete, reset_offsets
-schema: view, create, delete, edit, modify_global_compatibility
-connect: view, edit, create
-ksql: execute
+- clusterconfig: view, edit
+- topic: view, create, edit, delete, messages_read, messages_produce, messages_delete
+- consumer: view, delete, reset_offsets
+- schema: view, create, delete, edit, modify_global_compatibility
+- connect: view, edit, create
+- ksql: execute
 
 # Example file
-A complete file example:
+#### A complete file example:
 ```
 rbac:
   roles:
@@ -166,7 +166,7 @@ rbac:
           actions: [ execute ]
 
 ```
-A read-only setup:
+#### A read-only setup:
 ```
 rbac:
   roles:
@@ -198,7 +198,7 @@ rbac:
           actions: [ view ]
 
 ```
-An admin-group setup example:
+#### An admin-group setup example:
 ```
 rbac:
   roles:
