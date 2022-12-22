@@ -1,6 +1,11 @@
 # Role based access control
 In this article we'll guide how to setup Kafka-UI with role-based access control.
 
+## Authentication methods
+First of all, you'd need to setup authentication method(s).
+Refer to [this](https://github.com/provectus/kafka-ui/wiki/OAuth-Configuration) article for OAuth2 setup.
+LDAP: TBD
+
 ## Config placement
 First of all you have to decide if either:
 1. You wish to store all roles in a separate config file
