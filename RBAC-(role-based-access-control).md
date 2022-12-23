@@ -84,7 +84,7 @@ An example for enabling viewing and creating topics which name start with "derp"
 ```
 
 #### Actions
-A list of all the actions for the corresponding resources (please note neither resource or action names are case-sensitive):
+A list of all the actions for the corresponding resources (please note neither resource nor action names are case-sensitive):
 - `clusterconfig`: `view`, `edit`
 - `topic`: `view`, `create`, `edit`, `delete`, `messages_read`, `messages_produce`, `messages_delete`
 - `consumer`: `view`, `delete`, `reset_offsets`
