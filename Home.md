@@ -1,1 +1,1 @@
-test
+# All docs could be found [here](https://docs.kafka-ui.provectus.io/)
